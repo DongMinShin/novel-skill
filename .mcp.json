@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "novel-ai-service": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/ai-service.js"],
+      "env": {
+        "AI_PROVIDER": "${AI_PROVIDER:-claude}",
+        "API_KEY": "${API_KEY}",
+        "MODEL_NAME": "${MODEL_NAME:-claude-3-sonnet-20240229}"
+      }
+    }
+  }
+}
